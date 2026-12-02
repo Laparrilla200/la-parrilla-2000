@@ -1,0 +1,33 @@
+{
+  "name": "La Parrilla 200 — POS & Cocina",
+  "short_name": "Parrilla 200",
+  "description": "Sistema POS en tiempo real, Cocina KDS, Inventario, Cierres, Propinas, Cuentas por Cobrar y Alertas para La Parrilla 200.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#121212",
+  "theme_color": "#d32f2f",
+  "categories": ["business", "food", "productivity"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
